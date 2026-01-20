@@ -1,0 +1,43 @@
+{
+  "changed_files": [
+    "services\\auth.py",
+    "api\\handlers.py"
+  ],
+  "total_impacted_files": 3,
+  "direct_impact_count": 3,
+  "transitive_impact_count": 1,
+  "max_dependency_depth": 0,
+  "impacts": {
+    "services\\auth.py": {
+      "direct_impacts": [
+        "api\\handlers.py",
+        "main.py"
+      ],
+      "transitive_impacts": [
+        "api\\routes.py"
+      ],
+      "total_impact": 3
+    },
+    "api\\handlers.py": {
+      "direct_impacts": [
+        "api\\routes.py",
+        "main.py"
+      ],
+      "transitive_impacts": [],
+      "total_impact": 2
+    }
+  },
+  "risk_assessment": {
+    "score": 47.14,
+    "level": "MEDIUM",
+    "factors": {
+      "impacted_files": 3,
+      "total_files": 7,
+      "impact_ratio": 42.86,
+      "max_depth": 0,
+      "impact_count_score": 85.71,
+      "depth_score": 0,
+      "ratio_score": 42.86
+    }
+  }
+}

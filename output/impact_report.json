@@ -1,0 +1,34 @@
+{
+  "changed_files": [
+    "analyzer\\graph_builder.py"
+  ],
+  "total_impacted_files": 4,
+  "direct_impact_count": 4,
+  "transitive_impact_count": 0,
+  "max_dependency_depth": 0,
+  "impacts": {
+    "analyzer\\graph_builder.py": {
+      "direct_impacts": [
+        "demo.py",
+        "main.py",
+        "verify_installation.py",
+        "visualize\\graph_visualizer.py"
+      ],
+      "transitive_impacts": [],
+      "total_impact": 4
+    }
+  },
+  "risk_assessment": {
+    "score": 24.44,
+    "level": "LOW",
+    "factors": {
+      "impacted_files": 4,
+      "total_files": 18,
+      "impact_ratio": 22.22,
+      "max_depth": 0,
+      "impact_count_score": 44.44,
+      "depth_score": 0,
+      "ratio_score": 22.22
+    }
+  }
+}
